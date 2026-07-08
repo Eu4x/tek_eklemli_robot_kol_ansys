@@ -1,0 +1,21 @@
+/COM,ANSYS RELEASE 2025 R2           BUILD 25.2      UP20250519       02:30:47
+
+ *** WARNING ***                         CP =       1.906   TIME= 02:30:49
+ Material number 12 (used by element 21395) should normally have at      
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                
+
+ *** WARNING ***                         CP =       5.016   TIME= 02:30:51
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       5.062   TIME= 02:30:51
+ Multi Point Constraint element (MPC184) is present in the model.  When  
+ performing modal analysis (ANTYPE,MODAL) make sure that MPC184          
+ elements are employed with other elements that provide flexibility to   
+ the structure.                                                          
+
+ *** WARNING ***                         CP =       5.234   TIME= 02:30:51
+ Material number 12 (used by element 21395) should normally have at      
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                

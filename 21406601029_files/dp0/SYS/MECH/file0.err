@@ -1,0 +1,24 @@
+/COM,ANSYS RELEASE 2025 R2           BUILD 25.2      UP20250519       02:29:55
+
+ *** WARNING ***                         CP =       1.750   TIME= 02:29:56
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       2.156   TIME= 02:29:56
+ Material number 12 (used by element 21395) should normally have at      
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                
+
+ *** WARNING ***                         CP =       8.719   TIME= 02:30:02
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         CP =       8.719   TIME= 02:30:02
+ Certain contact elements (for example 22257 & 21796) overlap with       
+ other.                                                                  
+
+ *** WARNING ***                         CP =      19.516   TIME= 02:30:12
+ Pivoting has been activated for the Distributed Sparse Matrix Solver .  
+ The memory required may greatly exceed the predicted amount.  In that   
+ event, use the DSPOPTION command to change the memory mode and/or       
+ memory size used by the Distributed Sparse Matrix Solver.               

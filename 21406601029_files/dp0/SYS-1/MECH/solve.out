@@ -1,0 +1,818 @@
+
+ Ansys Mechanical Enterprise                       
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2025 R2          LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright 1971-2025 Ansys, Inc.  All rights reserved.       *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2025 R2 
+     
+ Point Releases and Patches installed:   
+     
+ Ansys, Inc. License Manager 2025 R2 
+ Discovery (full install) 2025 R2
+ Core WB Files 2025 R2   
+ Additive 2025 R2
+ BladeModeler 2025 R2
+ CFX (includes CFD-Post) 2025 R2 
+ CFD-Post only 2025 R2   
+ Chemkin 2025 R2 
+ EnSight 2025 R2 
+ FENSAP-ICE 2025 R2  
+ Fluent (includes CFD-Post) 2025 R2  
+ Polyflow (includes CFD-Post) 2025 R2
+ Forte (includes EnSight) 2025 R2
+ ICEM CFD 2025 R2
+ Rocky 2025 R2   
+ Sinda 2025 R2   
+ Thermal Desktop 2025 R2 
+ TurboGrid 2025 R2   
+ Granta Selector 2025 R2 
+ Dynamic Reporting 2025 R2   
+ Remote Solve Manager Standalone Services 2025 R2
+ Aqwa 2025 R2
+ Autodyn 2025 R2 
+ Customization Files for User Programmable Features 2025 R2  
+ LS-DYNA 2025 R2 
+ Material Calibration App 2025 R2
+ Material Designer 2025 R2   
+ Mechanical Products 2025 R2 
+ Motion 2025 R2  
+ Sherlock 2025 R2
+ ACIS Geometry Interface 2025 R2 
+ AutoCAD Geometry Interface 2025 R2  
+ Catia, Version 4 Geometry Interface 2025 R2 
+ Catia, Version 5 Geometry Interface 2025 R2 
+ Catia, Version 6 Geometry Interface 2025 R2 
+ Creo Elements/Direct Modeling Geometry Interface 2025 R2
+ Creo Parametric Geometry Interface 2025 R2  
+ Inventor Geometry Interface 2025 R2 
+ JTOpen Geometry Interface 2025 R2   
+ NX Geometry Interface 2025 R2   
+ Parasolid Geometry Interface  2025 R2   
+ Solid Edge Geometry Interface 2025 R2   
+ SOLIDWORKS Geometry Interface 2025 R2   
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  BATCH MODE REQUESTED (-b)    = NOLIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  DISTRIBUTED MEMORY PARALLEL REQUESTED
+       4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
+    TOTAL OF     4 CORES REQUESTED
+  INPUT FILE NAME              = C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1\dummy.dat
+  OUTPUT FILE NAME             = C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1\solve.out
+  START-UP FILE MODE           = NOREAD
+  STOP FILE MODE               = NOREAD
+
+ RELEASE= 2025 R2              BUILD= 25.2      UP20250519   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=file0  02:30:47  JAN 13, 2026 CP=      0.203
+
+
+ PARAMETER _DS_PROGRESS =     999.0000000    
+
+ /INPUT FILE= ds.dat  LINE=       0
+
+
+
+ *** NOTE ***                            CP =       0.594   TIME= 02:30:48
+ The /CONFIG,NOELDB command is not valid in a distributed memory         
+ parallel solution.  Command is ignored.                                 
+
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE=  2.51333333    
+
+ ASSIGN FILE RSTP TO file.rst                                                                                                                                                                                                                                                            
+
+ *** NOTE ***                            CP =       0.625   TIME= 02:30:48
+ File= file.rst does not exist and will be created.                      
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A STATIC ANALYSIS
+  RESTART WILL BE PERFORMED FOR THE ANALYSIS OF LINEAR PERTURBATION
+  RESTART WILL BE PERFORMED BASED ON: 
+   PREVIOUS LOADSTEP =      1 SUBSTEP =      4
+
+ RESUME ANSYS DATA FROM FILE NAME=file.rdb                                                                                                                                                                                                                                                            
+     DO NOT PLOT ANYTHING
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = 21406601029--Static Structural (A5)                                   
+ ANALYSIS TYPE =  STATIC (STEADY-STATE)
+        14 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =            14
+     10755 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           22560
+     17727 NODES DEFINED         MAX NODE NUMBER =              26637
+         3 MATERIALS DEFINED     MAX MATERIAL NUMBER =              3
+         5 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =           10
+         2 SECTIONS DEFINED      MAX SECTION NUMBER =              13
+         3 COORD SYS DEFINED     MAX COORD SYS NUMBER =            14
+      4968 CONSTRNT EQNS DEFINED MAX CONSTRNT EQN NUMBER =       6915
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =       1795
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =        108
+ NUMBER OF DEFINED ELEM BODY LOADS    =          1
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+ CURRENT LOAD CASE =      0 OF      0
+ LOAD SET   =       1
+ SUBSTEP    =       1
+ TIME/FREQ  =   0.20000    
+
+ INITIAL JOBNAME = file0
+ CURRENT JOBNAME = file0
+
+ RESTART PROCEDURE RE-BUILDS BOUNDARY CONDITIONS
+ AND LOADING INFO UPTO THE CURRENT LOADSTEP 
+
+ READ ANSYS LOADS DATA FROM FILE= file.ldhi                                                                                                                                                                                                                                                           
+
+ DELETE SOLID MODEL BOUNDARY CONDITIONS
+ 
+ NUMBER OF NODAL CONSTRAINTS DELETED                       =      1795
+ NUMBER OF ELEMENT PRESSURES DELETED                       =       108
+ NUMBER OF ELEMENT FLUENCES DELETED                        =         1
+
+ SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR_MODAL
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_PROJECTSCRATCH_DIR_MODAL(1) = C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1\
+
+ SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR_MODAL
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_SOLVERFILES_DIR_MODAL(1) = C:\Users\ucare\Desktop\makel_proje_21406601029\21406601029_files\dp0\SYS-1\MECH\
+
+ SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR_MODAL
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_USERFILES_DIR_MODAL(1) = C:\Users\ucare\Desktop\makel_proje_21406601029\21406601029_files\user_files\
+
+ TITLE= 
+ 21406601029--Modal (B5)                                                       
+
+  ACT Extensions:
+      LSDYNA, 2025.2
+      5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+ /COM,     ANSYSMotion, 2025.2
+      20180725-3f81-49eb-9f31-41364844c769, wbex
+  
+
+ PERTURB: Enabling perturbation analysis with prestressed modal solution.
+ PERTURB: Enabling perturbation contact status remains the same as in restart step.
+ PERTURB: Enabling perturbation to delete all boundary conditions except for constraints and temperatures and also put all non-zero displacement constraints to zero values.
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise                       
+ 20120530  VERSION=WINDOWS x64   02:30:49  JAN 13, 2026 CP=      1.859
+
+ 21406601029--Modal (B5)                                                       
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ   ROTX ROTY ROTZ
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .STATIC (STEADY-STATE)
+      RESTART. . . . . . . . . . . . . . . . . . .ON
+   LINEAR PERTURBATION . . . . . . . . . . . . . .ON
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   NONLINEAR GEOMETRIC EFFECTS . . . . . . . . . .ON
+   STRESS-STIFFENING . . . . . . . . . . . . . . .ON
+
+ *** WARNING ***                         CP =       1.906   TIME= 02:30:49
+ Material number 12 (used by element 21395) should normally have at      
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                
+
+ *** NOTE ***                            CP =       2.031   TIME= 02:30:49
+ The step data was checked and warning messages were found.              
+  Please review output or errors file (                                  
+ C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1\ 
+ \file0.err ) for these warning messages.                                
+
+                      L O A D   S T E P   O P T I O N S
+
+   SOLUTION TO BE PERTURBED CORRESPONDS TO
+      TIME . . . . . . . . . . . . . . . . . . . .  1.0000    
+      LOAD STEP. . . . . . . . . . . . . . . . . .     1
+      SUBSTEP. . . . . . . . . . . . . . . . . . .     4
+   INERTIA LOADS                        X           Y           Z 
+      ACEL . . . . . . . . . . . .  0.0000      0.0000      9.8067
+
+ *** NOTE ***                            CP =       3.234   TIME= 02:30:49
+ This SOLVE command is only used to generate the matrices needed to      
+ perform the linear perturbation analysis.  The linear perturbation      
+ analysis corresponds to time = 1 (load step = 1, substep = 4).  No      
+ results are being written.                                              
+
+
+ LINEAR PERTURBATION ANALYSIS PROCEDURE DELETES ALL
+ BOUNDARY CONDITIONS EXCEPT CONSTRAINTS AND TEMPERATURES FROM DATABASE
+
+ PARAMETER _THICKRATIO =    0.6670000000    
+
+ THERMAL STRAINS ARE NOT INCLUDED IN THE LOAD VECTOR.
+
+
+ USE SYM. BLOCK LANCZOS MODE EXTRACTION METHOD
+  EXTRACT     6 MODES
+  NORMALIZE THE MODE SHAPES TO THE MASS MATRIX
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ PRINTOUT RESUMED BY /GOP
+
+ WRITE MISC ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR THE ENTITIES DEFINED BY COMPONENT _ELMISC 
+
+
+ EXPAND ALL EXTRACTED MODES
+  CALCULATE ELEMENT RESULTS AND NODAL DOF SOLUTION
+  CALCULATE STRESSES IN ANY DOWNSTREAM MODE SUPERPOSITION EXPANSION PASS
+
+ DO NOT COMBINE ELEMENT SAVE DATA FILES (.esav) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ DO NOT COMBINE ELEMENT MATRIX FILES (.emat) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ DO NOT COMBINE ASSEMBLED MATRIX FILES (.full) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** WARNING ***                         CP =       5.016   TIME= 02:30:51
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       5.062   TIME= 02:30:51
+ Multi Point Constraint element (MPC184) is present in the model.  When  
+ performing modal analysis (ANTYPE,MODAL) make sure that MPC184          
+ elements are employed with other elements that provide flexibility to   
+ the structure.                                                          
+
+ *** NOTE ***                            CP =       5.109   TIME= 02:30:51
+ The model data was checked and warning messages were found.             
+  Please review output or errors file (                                  
+ C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1\ 
+ \file0.err ) for these warning messages.                                
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+ ELEMENT TYPE         2 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+ ELEMENT TYPE         3 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise                       
+ 20120530  VERSION=WINDOWS x64   02:30:51  JAN 13, 2026 CP=      5.172
+
+ 21406601029--Modal (B5)                                                       
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ   ROTX ROTY ROTZ
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .MODAL                
+      EXTRACTION METHOD. . . . . . . . . . . . . .BLOCK LANCZOS
+   LINEAR PERTURBATION . . . . . . . . . . . . . .ON
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   THERMAL EXPANSION . . . . . . . . . . . . . . .OFF
+   PRESTRESS EFFECTS INCLUDED IF AVAILABLE . . . .YES
+   NUMBER OF MODES TO EXTRACT. . . . . . . . . . .     6
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
+   NUMBER OF MODES TO EXPAND . . . . . . . . . . .ALL
+   ELEMENT RESULTS CALCULATION . . . . . . . . . .ON 
+
+ *** WARNING ***                         CP =       5.234   TIME= 02:30:51
+ Material number 12 (used by element 21395) should normally have at      
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                
+
+ *** NOTE ***                            CP =       5.359   TIME= 02:30:51
+ The step data was checked and warning messages were found.              
+  Please review output or errors file (                                  
+ C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1\ 
+ \file0.err ) for these warning messages.                                
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   THERMAL STRAINS INCLUDED IN THE LOAD VECTOR . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      MISC        ALL       _ELMISC 
+
+
+ ELEMENT GEOMETRY HAS BEEN UPDATED USING TOTAL
+ DISPLACEMENTS FROM THE BASE ANALYSIS AT THE RESTART POINT.
+
+
+                         ***********  PRECISE MASS SUMMARY  ***********
+
+   TOTAL RIGID BODY MASS MATRIX ABOUT ORIGIN
+               Translational mass               |   Coupled translational/rotational mass
+        0.23759        0.0000        0.0000     |     0.0000       0.33686E-01  -0.75152E-03
+         0.0000       0.23759        0.0000     |   -0.33686E-01    0.0000       0.14352E-02
+         0.0000        0.0000       0.23759     |    0.75152E-03  -0.14352E-02    0.0000    
+     ------------------------------------------ | ------------------------------------------
+                                                |         Rotational mass (inertia)
+                                                |    0.58258E-02  -0.10042E-04  -0.43704E-03
+                                                |   -0.10042E-04   0.60184E-02  -0.10180E-03
+                                                |   -0.43704E-03  -0.10180E-03   0.28671E-03
+
+   TOTAL MASS = 0.23759    
+     The mass principal axes coincide with the global Cartesian axes
+
+   CENTER OF MASS (X,Y,Z)=   0.60407E-02   0.31631E-02   0.14178    
+
+   TOTAL INERTIA ABOUT CENTER OF MASS
+        0.10475E-02  -0.55023E-05  -0.23355E-03
+       -0.55023E-05   0.12338E-02   0.47556E-05
+       -0.23355E-03   0.47556E-05   0.27566E-03
+
+   PRINCIPAL INERTIAS =   0.11123E-02   0.12342E-02   0.21049E-03
+   ORIENTATION VECTORS OF THE INERTIA PRINCIPAL AXES IN GLOBAL CARTESIAN
+     ( 0.962, 0.054,-0.268) (-0.051, 0.999, 0.017) ( 0.269,-0.003, 0.963) 
+
+
+  *** MASS SUMMARY BY ELEMENT TYPE ***
+
+  TYPE      MASS
+     1  0.649552E-01
+     2  0.906055E-01
+     3  0.820294E-01
+
+  BLOCK LANCZOS CALCULATION OF UP TO     6 EIGENVECTORS.
+  NUMBER OF EQUATIONS              =        48609
+  MAXIMUM WAVEFRONT                =          570
+  MAXIMUM MODES STORED             =            6
+  MINIMUM EIGENVALUE               =  0.00000E+00
+  MAXIMUM EIGENVALUE               =  0.10000E+31
+
+
+
+  Memory allocated on only this MPI rank (rank     0)
+  -------------------------------------------------------------------
+  Equation solver memory allocated                     =    64.648 MB
+  Equation solver memory required for in-core mode     =    40.327 MB
+  Equation solver memory required for out-of-core mode =    16.779 MB
+  Total (solver and non-solver) memory allocated       =   655.472 MB
+
+
+  Total memory summed across all MPI ranks on this machines
+  -------------------------------------------------------------------
+  Equation solver memory allocated                     =   266.912 MB
+  Equation solver memory required for in-core mode     =   167.461 MB
+  Equation solver memory required for out-of-core mode =    65.639 MB
+  Total (solver and non-solver) memory allocated       =  1587.662 MB
+
+ *** NOTE ***                            CP =       6.984   TIME= 02:30:52
+ The Distributed Sparse Matrix Solver is currently running in the        
+ in-core memory mode.  This memory mode uses the most amount of memory   
+ in order to avoid using the hard drive as much as possible, which most  
+ often results in the fastest solution time.  This mode is recommended   
+ if enough physical memory is present to accommodate all of the solver   
+ data.                                                                   
+
+  Process memory required for in-core LANCZOS Workspace             =     54.123428 MB
+  Process memory required for out-of-core LANCZOS Workspace         =     1.759842 MB
+
+  Total   memory required for in-core LANCZOS Workspace             =     188.842773 MB
+  Total   memory required for out-of-core LANCZOS Workspace         =     6.381012 MB
+
+  Lanczos Memory Mode : INCORE
+
+
+  >> Shift # 1 :  |                                  : 6 Eigenvalues Converged
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise                       
+ 20120530  VERSION=WINDOWS x64   02:30:53  JAN 13, 2026 CP=      7.734
+
+ 21406601029--Modal (B5)                                                       
+
+
+
+ *** FREQUENCIES FROM BLOCK LANCZOS ITERATION ***
+
+  MODE    FREQUENCY (HERTZ)      
+
+
+    1     54.48261058852    
+    2     107.0660323502    
+    3     211.7201268198    
+    4     488.2737446838    
+    5     731.6030683110    
+    6     922.1646254696    
+
+   *** ELEMENT RESULT CALCULATION TIMES
+     TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
+
+        1      2875  SOLID187      0.156   0.000054
+        2      4771  SOLID187      0.328   0.000069
+        3      1945  SOLID187      0.094   0.000048
+        6        22  CONTA174      0.000   0.000000
+        8        12  CONTA174      0.000   0.000000
+       10       265  CONTA174      0.000   0.000000
+       12         1  MPC184        0.000   0.000000
+       13         1  MPC184        0.000   0.000000
+       14        36  SURF154       0.000   0.000000
+
+   *** NODAL LOAD CALCULATION TIMES
+     TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
+
+        1      2875  SOLID187      0.016   0.000005
+        2      4771  SOLID187      0.031   0.000007
+        3      1945  SOLID187      0.016   0.000008
+        6        22  CONTA174      0.000   0.000000
+        8        12  CONTA174      0.000   0.000000
+       10       265  CONTA174      0.000   0.000000
+       12         1  MPC184        0.000   0.000000
+       13         1  MPC184        0.000   0.000000
+       14        36  SURF154       0.000   0.000000
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise                       
+ 20120530  VERSION=WINDOWS x64   02:30:55  JAN 13, 2026 CP=      9.266
+
+ 21406601029--Modal (B5)                                                       
+
+
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****  X  DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     54.4826       0.18354E-01   0.40298E-01    0.136179    0.162390E-02    0.125588E-01    0.683485E-02
+     2     107.066       0.93400E-02   0.29592        1.000000    0.875662E-01    0.689770        0.368558    
+     3     211.720       0.47232E-02  -0.22679E-01    0.076640    0.514342E-03    0.693748        0.216482E-02
+     4     488.274       0.20480E-02   0.18025        0.609137    0.324912E-01    0.945026        0.136753    
+     5     731.603       0.13669E-02  -0.80933E-01    0.273502    0.655023E-02    0.995683        0.275693E-01
+     6     922.165       0.10844E-02  -0.23625E-01    0.079838    0.558157E-03     1.00000        0.234923E-02
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.129304                        0.544229    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****  Y  DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     54.4826       0.18354E-01   0.32992        1.000000    0.108848        0.769436        0.458134    
+     2     107.066       0.93400E-02  -0.35720E-01    0.108269    0.127595E-02    0.778456        0.537037E-02
+     3     211.720       0.47232E-02   0.90452E-01    0.274163    0.818165E-02    0.836291        0.344358E-01
+     4     488.274       0.20480E-02   0.57683E-01    0.174837    0.332728E-02    0.859811        0.140042E-01
+     5     731.603       0.13669E-02   0.12914        0.391419    0.166766E-01    0.977695        0.701902E-01
+     6     922.165       0.10844E-02   0.56173E-01    0.170260    0.315536E-02     1.00000        0.132806E-01
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.141465                        0.595415    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****  Z  DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     54.4826       0.18354E-01   0.24653E-02    0.010807    0.607756E-05    0.725428E-04    0.255799E-04
+     2     107.066       0.93400E-02  -0.10442        0.457772    0.109039E-01    0.130224        0.458937E-01
+     3     211.720       0.47232E-02   0.39985E-01    0.175291    0.159884E-02    0.149308        0.672937E-02
+     4     488.274       0.20480E-02   0.22811        1.000000    0.520337E-01    0.770392        0.219005    
+     5     731.603       0.13669E-02   0.33797E-01    0.148164    0.114227E-02    0.784026        0.480770E-02
+     6     922.165       0.10844E-02   0.13451        0.589693    0.180941E-01     1.00000        0.761564E-01
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.837789E-01                    0.352618    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****ROTX DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     54.4826       0.18354E-01  -0.69003E-01    1.000000    0.476141E-02    0.916633        0.817301    
+     2     107.066       0.93400E-02   0.72244E-02    0.104697    0.521916E-04    0.926681        0.895874E-02
+     3     211.720       0.47232E-02  -0.13066E-01    0.189352    0.170716E-03    0.959546        0.293036E-01
+     4     488.274       0.20480E-02  -0.39772E-02    0.057638    0.158182E-04    0.962591        0.271521E-02
+     5     731.603       0.13669E-02  -0.13081E-01    0.189565    0.171101E-03    0.995530        0.293696E-01
+     6     922.165       0.10844E-02  -0.48187E-02    0.069833    0.232197E-04     1.00000        0.398568E-02
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.519446E-02                    0.891634    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****ROTY DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     54.4826       0.18354E-01   0.88640E-02    0.130994    0.785708E-04    0.149259E-01    0.130551E-01
+     2     107.066       0.93400E-02   0.67667E-01    1.000000    0.457886E-02    0.884762        0.760812    
+     3     211.720       0.47232E-02  -0.34981E-02    0.051695    0.122366E-04    0.887087        0.203321E-02
+     4     488.274       0.20480E-02   0.22857E-01    0.337789    0.522453E-03    0.986336        0.868096E-01
+     5     731.603       0.13669E-02  -0.84537E-02    0.124931    0.714655E-04    0.999913        0.118745E-01
+     6     922.165       0.10844E-02  -0.67839E-03    0.010025    0.460219E-06     1.00000        0.764690E-04
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.526404E-02                    0.874661    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****ROTZ DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     54.4826       0.18354E-01   0.92720E-02    0.873373    0.859693E-04    0.404268        0.299846    
+     2     107.066       0.93400E-02  -0.25654E-02    0.241650    0.658140E-05    0.435217        0.229548E-01
+     3     211.720       0.47232E-02  -0.10616E-01    1.000000    0.112705E-03    0.965209        0.393096    
+     4     488.274       0.20480E-02  -0.35467E-03    0.033408    0.125793E-06    0.965801        0.438743E-03
+     5     731.603       0.13669E-02  -0.14661E-02    0.138095    0.214931E-05    0.975908        0.749642E-02
+     6     922.165       0.10844E-02  -0.22635E-02    0.213207    0.512326E-05     1.00000        0.178690E-01
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.212654E-03                    0.741700    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+ *** NOTE ***                            CP =       9.266   TIME= 02:30:55
+ The modes requested are mass normalized (Nrmkey on MODOPT).  However,   
+ the modal masses and kinetic energies below are calculated with unit    
+ normalized modes.                                                       
+
+        ***** MODAL MASSES, KINETIC ENERGIES, AND TRANSLATIONAL EFFECTIVE MASSES SUMMARY *****
+
+                                                                         EFFECTIVE MASS
+  MODE  FREQUENCY   MODAL MASS     KENE      |      X-DIR      RATIO%   Y-DIR      RATIO%   Z-DIR      RATIO% 
+     1   54.48      0.1027E-01   601.9       |    0.1624E-02    0.68  0.1088       45.81  0.6078E-05    0.00
+     2   107.1      0.3170E-01   7173.       |    0.8757E-01   36.86  0.1276E-02    0.54  0.1090E-01    4.59
+     3   211.7      0.1587E-02   1404.       |    0.5143E-03    0.22  0.8182E-02    3.44  0.1599E-02    0.67
+     4   488.3      0.8129E-03   3826.       |    0.3249E-01   13.68  0.3327E-02    1.40  0.5203E-01   21.90
+     5   731.6      0.3961E-03   4185.       |    0.6550E-02    2.76  0.1668E-01    7.02  0.1142E-02    0.48
+     6   922.2      0.2616E-03   4391.       |    0.5582E-03    0.23  0.3155E-02    1.33  0.1809E-01    7.62
+ --------------------------------------------------------------------------------------------------------------
+   sum                                       |    0.1293       54.42  0.1415       59.54  0.8378E-01   35.26
+ --------------------------------------------------------------------------------------------------------------
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+       31.000 MB WRITTEN ON ELEMENT MATRIX FILE: file0.emat
+       10.438 MB WRITTEN ON ELEMENT SAVED DATA FILE: file0.esav
+        9.875 MB WRITTEN ON ASSEMBLED MATRIX FILE: file0.full
+        0.812 MB WRITTEN ON MODAL MATRIX FILE: file0.mode
+        1.812 MB WRITTEN ON RESULTS FILE: file0.rst
+ *************** Write FE CONNECTORS *********
+
+ WRITE OUT CONSTRAINT EQUATIONS TO FILE= file.ce                                                                                                                                                                                                                                                             
+
+ *GET  _NMODALSOLPROC  FROM  ACTI  ITEM=NUMC       VALUE=  4.00000000    
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  CP =         9.531
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  2.51527778    
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise                       
+ 20120530  VERSION=WINDOWS x64   02:30:55  JAN 13, 2026 CP=      9.547
+
+ 21406601029--Modal (B5)                                                       
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            CP =       9.547   TIME= 02:30:55
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+
+ *** NOTE ***                            CP =       9.547   TIME= 02:30:55
+ The nodal coordinates were updated from their original locations during 
+ a prior operation (an explicit UPCOORD or UPGEOM, or a linear           
+ perturbation analysis).                                                 
+
+ PRINTOUT RESUMED BY /GOP
+
+ Set Encoding of XML File to:ISO-8859-1
+
+ Set Output of XML File to:
+     PARM,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,
+         ,     ,     ,     ,     ,     ,     ,
+
+ DATABASE WRITTEN ON FILE  parm.xml                                                                                                                                                                                                                                                            
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  CP =         9.672
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE=  2.51527778    
+
+ PARAMETER _PREPTIME =     0.000000000    
+
+ PARAMETER _SOLVTIME =     59.00000000    
+
+ PARAMETER _POSTTIME =     0.000000000    
+
+ PARAMETER _TOTALTIM =     59.00000000    
+
+ *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.03853565    
+
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.158882500    
+
+ *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  2.00000000    
+
+ *GET  _NDOFS    FROM  ACTI  ITEM=SOLU NDOF  VALUE=  48609.0000    
+
+ /FCLEAN COMMAND REMOVING ALL LOCAL FILES
+ --- Total number of nodes = 17718
+ --- Total number of elements = 10755
+ --- Element load balance ratio = 1.03853565
+ --- Time to combine distributed files = 0.1588825
+ --- Sparse memory mode = 2
+ --- Number of DOF = 48609
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=          4
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2025 R2            Build: 25.2       Update: UP20250519   Platform: WINDOWS x64 
+Date Run: 01/13/2026   Time: 02:31     Process ID: 2944
+Operating System: Windows 11  (Build: 26200)
+
+Processor Model: 11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :    8
+Number of physical cores available      :    4
+Number of processes requested           :    4
+Number of threads per process requested :    1
+Total number of cores requested         :    4 (Distributed Memory Parallel)               
+MPI Type: INTELMPI
+MPI Version: Intel(R) MPI Library 2021.14 for Windows* OS
+
+
+GPU Acceleration: Not Requested
+
+Job Name: file0
+Input File: dummy.dat
+
+  Core                Machine Name   Working Directory
+ -----------------------------------------------------
+     0                   ucaremir1   C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1
+     1                   ucaremir1   C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1
+     2                   ucaremir1   C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1
+     3                   ucaremir1   C:\Users\ucare\Desktop\makel_proje_21406601029\_ProjectScratch\ScrE1A1
+ 
+Latency time from master to core     1 =    3.627 microseconds
+Latency time from master to core     2 =    3.249 microseconds
+Latency time from master to core     3 =    4.631 microseconds
+ 
+Communication speed from master to core     1 =  3026.23 MB/sec
+Communication speed from master to core     2 =  3677.06 MB/sec
+Communication speed from master to core     3 =  3881.87 MB/sec
+
+Total CPU time for main thread                    :        7.5 seconds
+Total CPU time summed for all threads             :       10.2 seconds
+
+Elapsed time spent obtaining a license            :        0.6 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.0 seconds
+Elapsed time spent solution - preprocessing       :        0.6 seconds
+Elapsed time spent computing solution             :        4.9 seconds
+Elapsed time spent solution - postprocessing      :        0.2 seconds
+Elapsed time spent post-processing model (/POST1) :        0.0 seconds
+ 
+Eigensolver used                                  :            Block Lanczos
+Equation solver computational rate                :       28.5 Gflops
+
+Sum of disk space used on all processes           :      211.6 MB
+
+Sum of memory used on all processes               :      532.0 MB
+Sum of memory allocated on all processes          :     3072.0 MB
+Physical memory available                         :         16 GB
+Total amount of I/O written to disk               :        0.3 GB
+Total amount of I/O read from disk                :        1.2 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2025 R2         Build 25.2         UP20250519    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)     1024 MB     Scratch Memory Requested   1024 MB |
+ |  Max Database Used(Master)     17 MB     Max Scratch Used(Master)    131 MB |
+ |  Max Database Used(Workers)     1 MB     Max Scratch Used(Workers)   134 MB |
+ |  Sum Database Used(All)        20 MB     Sum Scratch Used(All)       512 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =         10.250       Time  =  02:31:05          |
+ |        Elapsed Time (sec) =         23.000       Date  =  01/13/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*
